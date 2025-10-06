@@ -1,0 +1,1587 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BabyZone</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="checkout style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="bg-warning text-dark py-2">
+        <div class="container d-flex align-items-center justify-content-center">
+            <i class="bi bi-gear-fill me-2"></i>
+            <span><strong>Get Rs:250 additional off</strong> on cart value of Rs:2999 and above</span>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom border-bottom">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-start" href="#">
+                <img src="images/baby zone.png" alt="logo" width="40" class="me-2">
+                <span class="fw-bold text-primary">BabyZone</span>
+            </a>
+
+            <form class="d-flex mx-auto w-50">
+                <input class="form-control rounded-pill me-1" type="search" placeholder="Search here">
+                <button class="btn btn-outline-black rounded-pill"><i class="bi bi-mic"></i></button>
+            </form>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="INDEX.HTML">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contact</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="forum.html">Forum</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="parenting.html">Parentingclass</a>
+                            </li>
+                           <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Account
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Login </a></li>
+                                    <li><a class="dropdown-item" href="#">Register</a></li>
+
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="cart.html">Cart</a>
+                            </li>
+                        </ul>
+                            <a href="cart.html" class="nav-link position-relative">
+                                <i class="bi bi-cart"></i>
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning">1</span>
+                            </a>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </nav>
+    </div>
+    <nav class="navbar navbar-categories navbar-expand-lg navbar-light">
+        <div class="container-fluid">
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+
+                    <!-- Mega Menu Dropdown -->
+                    <li class="nav-item dropdown-lg">
+                        <a class="nav-link dropdown-toggle text-white" href="#" id="megaMenu" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            All Categories
+                        </a>
+                        <div class="dropdown-menu mega-menu" aria-labelledby="megaMenu">
+                            <div class="row">
+
+                                <div class="col-md-3">
+                                    <h6>Baby Boys Clothing</h6>
+                                    <a href="#">Baby boys shirts</a>
+                                    <a href="#">Baby boys jeans & trousers</a>
+                                    <a href="#">Baby boys shorts</a>
+                                    <a href="#">Baby boys sweaters</a>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <h6>Baby Girls Clothing</h6>
+                                    <a href="#">Baby girls tops & t-shirts</a>
+                                    <a href="#">Baby girls dresses & frocks</a>
+                                    <a href="#">Baby girls sweaters</a>
+                                    <a href="#">Baby girls jackets</a>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <h6>Baby Hair Care</h6>
+                                    <a href="#">Baby shampoo</a>
+                                    <a href="#">Baby conditioner</a>
+                                    <a href="#">Baby hair oil</a>
+
+                                </div>
+
+                                <div class="col-md-3">
+                                    <h6>Baby Bedding</h6>
+                                    <a href="#">Baby bedding sets</a>
+                                    <a href="#">Baby cot sheets</a>
+                                    <a href="#">Baby pillows</a>
+                                    <a href="#">Baby mosquito nets</a>
+                                </div>
+                                <section class="footer">
+                                    <footer>
+                                        <div class="footer-container">
+
+                                            <!-- Logo & Address -->
+                                            <div class="footer-logo">
+                                                <img src="images/baby zone.png" alt="BabyZone">
+                                                <p>4th street, pallavaram,<br>
+                                                    Near bus stand<br>
+                                                    Madurai-234567</p>
+                                            </div>
+
+                                            <!-- Top Categories -->
+                                            <div class="footer-col">
+                                                <h4>Top categories</h4>
+                                                <ul>
+                                                    <li><a href="#">Baby Fashion</a></li>
+                                                    <li><a href="#">Toys</a></li>
+                                                    <li><a href="#">Footwear & Accessories</a></li>
+                                                    <li><a href="#">Moms & Baby care</a></li>
+                                                    <li><a href="#">Furniture & Bedding</a></li>
+                                                    <li><a href="#">Rental services</a></li>
+                                                </ul>
+                                            </div>
+
+                                            <!-- Customer Support -->
+                                            <div class="footer-col">
+                                                <h4>Customer support</h4>
+                                                <ul>
+                                                    <li><a href="#">Help & contact us</a></li>
+                                                    <li><a href="#">Delivery information</a></li>
+                                                    <li><a href="#">Track your order</a></li>
+                                                    <li><a href="#">Returns & exchange</a></li>
+                                                    <li><a href="#">Promotion Terms & conditions</a></li>
+                                                    <li><a href="#">Terms & conditions</a></li>
+                                                </ul>
+                                            </div>
+
+                                            <!-- Useful Links -->
+                                            <div class="footer-col">
+                                                <h4>Useful Links</h4>
+                                                <ul>
+                                                    <li><a href="#">Store finder</a></li>
+                                                    <li><a href="#">Sitemap</a></li>
+                                                    <li><a href="#">Fees and payments policy</a></li>
+                                                </ul>
+                                            </div>
+
+                                            <!-- About -->
+                                            <div class="footer-col">
+                                                <h4>About BabyZone</h4>
+                                                <ul>
+                                                    <li><a href="#">Privacy Policy</a></li>
+                                                    <li><a href="#">Terms & conditions</a></li>
+                                                </ul>
+                                            </div>
+
+                                            <!-- Social Media -->
+                                            <div class="footer-col">
+                                                <h4>Social Media</h4>
+                                                <div class="social-icons">
+                                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                                    <a href="#"><i class="fab fa-youtube"></i></a>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </footer>
+                                </section>
+
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown-lg">
+                        <a class="nav-link dropdown-toggle text-white" href="#" id="megaMenu" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Baby fashion
+                        </a>
+                        <div class="dropdown-menu mega-menu" aria-labelledby="megaMenu">
+                            <div class="row">
+
+                                <div class="col-md-3">
+                                    <h6>New baby clothing</h6>
+                                    <a href="#">New born baby onesies & rompers</a>
+                                    <a href="#">New born baby Nightwear & sleep suits</a>
+                                    <a href="#">New born baby sets & suits</a>
+                                    <a href="#">New born baby baby dresses & frocks </a>
+                                </div>
+                                <div class="col-md-3">
+                                    <h6>Baby Boys Clothing</h6>
+                                    <a href="#">Baby boys shirts</a>
+                                    <a href="#">Baby boys jeans & trousers</a>
+                                    <a href="#">Baby boys shorts</a>
+                                    <a href="#">Baby boys sweaters</a>
+                                </div>
+
+                                <div class="col-md-3">
+                                    <h6>Baby Girls Clothing</h6>
+                                    <a href="#">Baby girls tops & t-shirts</a>
+                                    <a href="#">Baby girls dresses & frocks</a>
+                                    <a href="#">Baby girls sweaters</a>
+                                    <a href="#">Baby girls jackets</a>
+                                </div>
+                            </div>
+                            <section class="footer">
+                                <footer>
+                                    <div class="footer-container">
+
+                                        <!-- Logo & Address -->
+                                        <div class="footer-logo">
+                                            <img src="images/baby zone.png" alt="BabyZone">
+                                            <p>4th street, pallavaram,<br>
+                                                Near bus stand<br>
+                                                Madurai-234567</p>
+                                        </div>
+
+                                        <!-- Top Categories -->
+                                        <div class="footer-col">
+                                            <h4>Top categories</h4>
+                                            <ul>
+                                                <li><a href="#">Baby Fashion</a></li>
+                                                <li><a href="#">Toys</a></li>
+                                                <li><a href="#">Footwear & Accessories</a></li>
+                                                <li><a href="#">Moms & Baby care</a></li>
+                                                <li><a href="#">Furniture & Bedding</a></li>
+                                                <li><a href="#">Rental services</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <!-- Customer Support -->
+                                        <div class="footer-col">
+                                            <h4>Customer support</h4>
+                                            <ul>
+                                                <li><a href="#">Help & contact us</a></li>
+                                                <li><a href="#">Delivery information</a></li>
+                                                <li><a href="#">Track your order</a></li>
+                                                <li><a href="#">Returns & exchange</a></li>
+                                                <li><a href="#">Promotion Terms & conditions</a></li>
+                                                <li><a href="#">Terms & conditions</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <!-- Useful Links -->
+                                        <div class="footer-col">
+                                            <h4>Useful Links</h4>
+                                            <ul>
+                                                <li><a href="#">Store finder</a></li>
+                                                <li><a href="#">Sitemap</a></li>
+                                                <li><a href="#">Fees and payments policy</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <!-- About -->
+                                        <div class="footer-col">
+                                            <h4>About BabyZone</h4>
+                                            <ul>
+                                                <li><a href="#">Privacy Policy</a></li>
+                                                <li><a href="#">Terms & conditions</a></li>
+                                            </ul>
+                                        </div>
+
+                                        <!-- Social Media -->
+                                        <div class="footer-col">
+                                            <h4>Social Media</h4>
+                                            <div class="social-icons">
+                                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                                <a href="#"><i class="fab fa-youtube"></i></a>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </footer>
+                            </section>
+
+                        </div>
+                    </li>
+
+                    <li class="nav-item dropdown-lg">
+                        <a class="nav-link dropdown-toggle text-white" href="#" id="megaMenu" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            toys
+                        </a>
+                        <div class="dropdown-menu mega-menu" aria-labelledby="megaMenu">
+                            <div class="row">
+
+
+                                <div class="container-fluid py-4">
+                                    <div class="row">
+
+                                        <!-- Sidebar Filters -->
+                                        <div class="col-md-3">
+                                            <div class="filter-box">
+                                                <h5>Filters</h5>
+
+                                                <p class="fw-bold">Gender</p>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="boy">
+                                                    <label class="form-check-label" for="boy">Boy</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="girl">
+                                                    <label class="form-check-label" for="girl">Girl</label>
+                                                </div>
+
+                                                <p class="fw-bold mt-3">Age group</p>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age1">
+                                                    <label class="form-check-label" for="age1">0-6 months</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age2">
+                                                    <label class="form-check-label" for="age2">7-12 months</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age3">
+                                                    <label class="form-check-label" for="age3">Kids</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age4">
+                                                    <label class="form-check-label" for="age4">Adults</label>
+                                                </div>
+
+                                                <p class="fw-bold mt-3">Brands</p>
+                                                <div class="scroll-box">
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand1">
+                                                        <label class="form-check-label" for="brand1">Babyhug</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand2">
+                                                        <label class="form-check-label" for="brand2">Babyoye</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand3">
+                                                        <label class="form-check-label" for="brand3">Kookie Kids</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand4">
+                                                        <label class="form-check-label" for="brand4">Carter’s</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Product Grid -->
+                                        <div class="col-md-9">
+                                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                                <h4>Toys</h4>
+                                                <select class="form-select w-auto">
+                                                    <option>New arrivals</option>
+                                                    <option>Price: Low to High</option>
+                                                    <option>Price: High to Low</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="row g-4">
+
+                                                <!-- Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black">
+                                                        <img src="images/baby yellow slide.jpg" alt="Product"
+                                                            height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>Yellow and Green Dino Slide</h6>
+                                                            <p class="mb-1">Price: ₹1,700</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Another Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black ">
+                                                        <img src="images/premium magic yellow sticks.jpg" alt="Product"
+                                                            height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>Premium Magnetic Building Sticks</h6>
+                                                            <p class="mb-1">Price: ₹500</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Another Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black ">
+                                                        <img src="images/premium baby kick.jpg" alt="Product"
+                                                            height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>Premium Baby Kick & Play Piano</h6>
+                                                            <p class="mb-1">Price: ₹749</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+                                        <section class="footer">
+                                            <footer>
+                                                <div class="footer-container">
+
+                                                    <!-- Logo & Address -->
+                                                    <div class="footer-logo">
+                                                        <img src="images/baby zone.png" alt="BabyZone">
+                                                        <p>4th street, pallavaram,<br>
+                                                            Near bus stand<br>
+                                                            Madurai-234567</p>
+                                                    </div>
+
+                                                    <!-- Top Categories -->
+                                                    <div class="footer-col">
+                                                        <h4>Top categories</h4>
+                                                        <ul>
+                                                            <li><a href="#">Baby Fashion</a></li>
+                                                            <li><a href="#">Toys</a></li>
+                                                            <li><a href="#">Footwear & Accessories</a></li>
+                                                            <li><a href="#">Moms & Baby care</a></li>
+                                                            <li><a href="#">Furniture & Bedding</a></li>
+                                                            <li><a href="#">Rental services</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- Customer Support -->
+                                                    <div class="footer-col">
+                                                        <h4>Customer support</h4>
+                                                        <ul>
+                                                            <li><a href="#">Help & contact us</a></li>
+                                                            <li><a href="#">Delivery information</a></li>
+                                                            <li><a href="#">Track your order</a></li>
+                                                            <li><a href="#">Returns & exchange</a></li>
+                                                            <li><a href="#">Promotion Terms & conditions</a></li>
+                                                            <li><a href="#">Terms & conditions</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- Useful Links -->
+                                                    <div class="footer-col">
+                                                        <h4>Useful Links</h4>
+                                                        <ul>
+                                                            <li><a href="#">Store finder</a></li>
+                                                            <li><a href="#">Sitemap</a></li>
+                                                            <li><a href="#">Fees and payments policy</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- About -->
+                                                    <div class="footer-col">
+                                                        <h4>About BabyZone</h4>
+                                                        <ul>
+                                                            <li><a href="#">Privacy Policy</a></li>
+                                                            <li><a href="#">Terms & conditions</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- Social Media -->
+                                                    <div class="footer-col">
+                                                        <h4>Social Media</h4>
+                                                        <div class="social-icons">
+                                                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                                            <a href="#"><i class="fab fa-instagram"></i></a>
+                                                            <a href="#"><i class="fab fa-twitter"></i></a>
+                                                            <a href="#"><i class="fab fa-youtube"></i></a>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+                                            </footer>
+                                        </section>
+
+                                    </div>
+                                </div>
+                    <li class="nav-item dropdown-lg">
+                        <a class="nav-link dropdown-toggle text-white" href="#" id="megaMenu" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Foots wear & Accessories
+                        </a>
+                        <div class="dropdown-menu mega-menu" aria-labelledby="megaMenu">
+                            <div class="row">
+
+
+                                <div class="container-fluid py-4">
+                                    <div class="row">
+
+                                        <!-- Sidebar Filters -->
+                                        <div class="col-md-3">
+                                            <div class="filter-box">
+                                                <h5>Filters</h5>
+
+                                                <p class="fw-bold">Gender</p>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="boy">
+                                                    <label class="form-check-label" for="boy">Boy</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="girl">
+                                                    <label class="form-check-label" for="girl">Girl</label>
+                                                </div>
+
+                                                <p class="fw-bold mt-3">Age group</p>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age1">
+                                                    <label class="form-check-label" for="age1">0-6 months</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age2">
+                                                    <label class="form-check-label" for="age2">7-12 months</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age3">
+                                                    <label class="form-check-label" for="age3">Kids</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age4">
+                                                    <label class="form-check-label" for="age4">Adults</label>
+                                                </div>
+
+                                                <p class="fw-bold mt-3">Brands</p>
+                                                <div class="scroll-box">
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand1">
+                                                        <label class="form-check-label" for="brand1">Babyhug</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand2">
+                                                        <label class="form-check-label" for="brand2">Babyoye</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand3">
+                                                        <label class="form-check-label" for="brand3">Kookie Kids</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand4">
+                                                        <label class="form-check-label" for="brand4">Carter’s</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Product Grid -->
+                                        <div class="col-md-9">
+                                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                                <h4>Footswear & Accessories</h4>
+                                                <select class="form-select w-auto">
+                                                    <h4>Sort by</h4>
+                                                    <option>New arrivals</option>
+                                                    <option>Price: Low to High</option>
+                                                    <option>Price: High to Low</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="row g-4">
+
+                                                <!-- Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black">
+                                                        <img src="images/footwear .webp" alt="Product" height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>clogs with backstrap mick mouse & Daisy Duck Applique
+                                                            </h6>
+                                                            <p class="mb-1">Price: ₹599</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Another Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black ">
+                                                        <img src="images/boy footwear .webp" alt="Product"
+                                                            height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>Cute walk with babybug</h6>
+                                                            <p class="mb-1">Price: ₹930</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Another Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black ">
+                                                        <img src="images/baby swing bag.jpg" alt="Product"
+                                                            height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>Swingging bag with baby shark print Blue</h6>
+                                                            <p class="mb-1">Price: ₹490</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                        <section class="footer">
+                                            <footer>
+                                                <div class="footer-container">
+
+                                                    <!-- Logo & Address -->
+                                                    <div class="footer-logo">
+                                                        <img src="images/baby zone.png" alt="BabyZone">
+                                                        <p>4th street, pallavaram,<br>
+                                                            Near bus stand<br>
+                                                            Madurai-234567</p>
+                                                    </div>
+
+                                                    <!-- Top Categories -->
+                                                    <div class="footer-col">
+                                                        <h4>Top categories</h4>
+                                                        <ul>
+                                                            <li><a href="#">Baby Fashion</a></li>
+                                                            <li><a href="#">Toys</a></li>
+                                                            <li><a href="#">Footwear & Accessories</a></li>
+                                                            <li><a href="#">Moms & Baby care</a></li>
+                                                            <li><a href="#">Furniture & Bedding</a></li>
+                                                            <li><a href="#">Rental services</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- Customer Support -->
+                                                    <div class="footer-col">
+                                                        <h4>Customer support</h4>
+                                                        <ul>
+                                                            <li><a href="#">Help & contact us</a></li>
+                                                            <li><a href="#">Delivery information</a></li>
+                                                            <li><a href="#">Track your order</a></li>
+                                                            <li><a href="#">Returns & exchange</a></li>
+                                                            <li><a href="#">Promotion Terms & conditions</a></li>
+                                                            <li><a href="#">Terms & conditions</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- Useful Links -->
+                                                    <div class="footer-col">
+                                                        <h4>Useful Links</h4>
+                                                        <ul>
+                                                            <li><a href="#">Store finder</a></li>
+                                                            <li><a href="#">Sitemap</a></li>
+                                                            <li><a href="#">Fees and payments policy</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- About -->
+                                                    <div class="footer-col">
+                                                        <h4>About BabyZone</h4>
+                                                        <ul>
+                                                            <li><a href="#">Privacy Policy</a></li>
+                                                            <li><a href="#">Terms & conditions</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- Social Media -->
+                                                    <div class="footer-col">
+                                                        <h4>Social Media</h4>
+                                                        <div class="social-icons">
+                                                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                                            <a href="#"><i class="fab fa-instagram"></i></a>
+                                                            <a href="#"><i class="fab fa-twitter"></i></a>
+                                                            <a href="#"><i class="fab fa-youtube"></i></a>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+                                            </footer>
+                                        </section>
+
+                                    </div>
+                                </div>
+                    <li class="nav-item dropdown-lg">
+                        <a class="nav-link dropdown-toggle text-white" href="#" id="megaMenu" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Moms & Babycares
+                        </a>
+                        <div class="dropdown-menu mega-menu" aria-labelledby="megaMenu">
+                            <div class="row">
+
+
+                                <div class="container-fluid py-4">
+                                    <div class="row">
+
+                                        <!-- Sidebar Filters -->
+                                        <div class="col-md-3">
+                                            <div class="filter-box">
+                                                <h5>Filters</h5>
+
+                                                <p class="fw-bold">Gender</p>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="boy">
+                                                    <label class="form-check-label" for="boy">Boy</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="girl">
+                                                    <label class="form-check-label" for="girl">Girl</label>
+                                                </div>
+
+                                                <p class="fw-bold mt-3">Age group</p>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age1">
+                                                    <label class="form-check-label" for="age1">0-6 months</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age2">
+                                                    <label class="form-check-label" for="age2">7-12 months</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age3">
+                                                    <label class="form-check-label" for="age3">Kids</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age4">
+                                                    <label class="form-check-label" for="age4">Adults</label>
+                                                </div>
+
+                                                <p class="fw-bold mt-3">Brands</p>
+                                                <div class="scroll-box">
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand1">
+                                                        <label class="form-check-label" for="brand1">Babyhug</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand2">
+                                                        <label class="form-check-label" for="brand2">Babyoye</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand3">
+                                                        <label class="form-check-label" for="brand3">Kookie Kids</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand4">
+                                                        <label class="form-check-label" for="brand4">Carter’s</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Product Grid -->
+                                        <div class="col-md-9">
+                                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                                <h4>Moms & baby care</h4>
+                                                <select class="form-select w-auto">
+                                                    <h4>Sort by</h4>
+                                                    <option>New arrivals</option>
+                                                    <option>Price: Low to High</option>
+                                                    <option>Price: High to Low</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="row g-4">
+
+                                                <!-- Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black">
+                                                        <img src="images/rec2.png" alt="Product" height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>Abracadabra Face Washers-D for Dino -pack of 5
+                                                                multicolor</h6>
+                                                            <p class="mb-1">Price: ₹1599</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Another Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black ">
+                                                        <img src="images/screnn 1.png" alt="Product" height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>99% Pure water wipes with lid</h6>
+                                                            <p class="mb-1">Price: ₹129</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Another Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black ">
+                                                        <img src="images/rec 1.png" alt="Product" height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>Mothercare All We Know baby shampoo-300ml-orange</h6>
+                                                            <p class="mb-1">Price: ₹292</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                        <section class="footer">
+                                            <footer>
+                                                <div class="footer-container">
+
+                                                    <!-- Logo & Address -->
+                                                    <div class="footer-logo">
+                                                        <img src="images/baby zone.png" alt="BabyZone">
+                                                        <p>4th street, pallavaram,<br>
+                                                            Near bus stand<br>
+                                                            Madurai-234567</p>
+                                                    </div>
+
+                                                    <!-- Top Categories -->
+                                                    <div class="footer-col">
+                                                        <h4>Top categories</h4>
+                                                        <ul>
+                                                            <li><a href="#">Baby Fashion</a></li>
+                                                            <li><a href="#">Toys</a></li>
+                                                            <li><a href="#">Footwear & Accessories</a></li>
+                                                            <li><a href="#">Moms & Baby care</a></li>
+                                                            <li><a href="#">Furniture & Bedding</a></li>
+                                                            <li><a href="#">Rental services</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- Customer Support -->
+                                                    <div class="footer-col">
+                                                        <h4>Customer support</h4>
+                                                        <ul>
+                                                            <li><a href="#">Help & contact us</a></li>
+                                                            <li><a href="#">Delivery information</a></li>
+                                                            <li><a href="#">Track your order</a></li>
+                                                            <li><a href="#">Returns & exchange</a></li>
+                                                            <li><a href="#">Promotion Terms & conditions</a></li>
+                                                            <li><a href="#">Terms & conditions</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- Useful Links -->
+                                                    <div class="footer-col">
+                                                        <h4>Useful Links</h4>
+                                                        <ul>
+                                                            <li><a href="#">Store finder</a></li>
+                                                            <li><a href="#">Sitemap</a></li>
+                                                            <li><a href="#">Fees and payments policy</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- About -->
+                                                    <div class="footer-col">
+                                                        <h4>About BabyZone</h4>
+                                                        <ul>
+                                                            <li><a href="#">Privacy Policy</a></li>
+                                                            <li><a href="#">Terms & conditions</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- Social Media -->
+                                                    <div class="footer-col">
+                                                        <h4>Social Media</h4>
+                                                        <div class="social-icons">
+                                                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                                            <a href="#"><i class="fab fa-instagram"></i></a>
+                                                            <a href="#"><i class="fab fa-twitter"></i></a>
+                                                            <a href="#"><i class="fab fa-youtube"></i></a>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+                                            </footer>
+                                        </section>
+
+
+                                    </div>
+                                </div>
+                    <li class="nav-item dropdown-lg">
+                        <a class="nav-link dropdown-toggle text-white" href="#" id="megaMenu" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Furniture & Bedding
+                        </a>
+                        <div class="dropdown-menu mega-menu" aria-labelledby="megaMenu">
+                            <div class="row">
+
+
+                                <div class="container-fluid py-4">
+                                    <div class="row">
+
+                                        <!-- Sidebar Filters -->
+                                        <div class="col-md-3">
+                                            <div class="filter-box">
+                                                <h5>Filters</h5>
+
+                                                <p class="fw-bold">Gender</p>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="boy">
+                                                    <label class="form-check-label" for="boy">Boy</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="girl">
+                                                    <label class="form-check-label" for="girl">Girl</label>
+                                                </div>
+
+                                                <p class="fw-bold mt-3">Age group</p>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age1">
+                                                    <label class="form-check-label" for="age1">0-6 months</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age2">
+                                                    <label class="form-check-label" for="age2">7-12 months</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age3">
+                                                    <label class="form-check-label" for="age3">Kids</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age4">
+                                                    <label class="form-check-label" for="age4">Adults</label>
+                                                </div>
+
+                                                <p class="fw-bold mt-3">Brands</p>
+                                                <div class="scroll-box">
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand1">
+                                                        <label class="form-check-label" for="brand1">Babyhug</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand2">
+                                                        <label class="form-check-label" for="brand2">Babyoye</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand3">
+                                                        <label class="form-check-label" for="brand3">Kookie Kids</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand4">
+                                                        <label class="form-check-label" for="brand4">Carter’s</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Product Grid -->
+                                        <div class="col-md-9">
+                                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                                <h4>Furniture & Bedding</h4>
+                                                <select class="form-select w-auto">
+                                                    <h4>Sort by</h4>
+                                                    <option>New arrivals</option>
+                                                    <option>Price: Low to High</option>
+                                                    <option>Price: High to Low</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="row g-4">
+
+                                                <!-- Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black">
+                                                        <img src="images/pink bed.jpg" alt="Product" height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>Filymore 8 pieces star Unicorn Diwan sets For Kids</h6>
+                                                            <p class="mb-1">Price: ₹7599</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Another Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black ">
+                                                        <img src="images/purple.jpg" alt="Product" height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>Purple solid Warm Blanket </h6>
+                                                            <p class="mb-1">Price: ₹3500</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Another Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black ">
+                                                        <img src="images/blanket bedsheets.jpg" alt="Product"
+                                                            height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>Filymore kids unicorn Elastic Fitted Bedsheets for
+                                                                single bed </h6>
+                                                            <p class="mb-1">Price: ₹5052</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <section class="footer">
+                                        <footer>
+                                            <div class="footer-container">
+
+                                                <!-- Logo & Address -->
+                                                <div class="footer-logo">
+                                                    <img src="images/baby zone.png" alt="BabyZone">
+                                                    <p>4th street, pallavaram,<br>
+                                                        Near bus stand<br>
+                                                        Madurai-234567</p>
+                                                </div>
+
+                                                <!-- Top Categories -->
+                                                <div class="footer-col">
+                                                    <h4>Top categories</h4>
+                                                    <ul>
+                                                        <li><a href="#">Baby Fashion</a></li>
+                                                        <li><a href="#">Toys</a></li>
+                                                        <li><a href="#">Footwear & Accessories</a></li>
+                                                        <li><a href="#">Moms & Baby care</a></li>
+                                                        <li><a href="#">Furniture & Bedding</a></li>
+                                                        <li><a href="#">Rental services</a></li>
+                                                    </ul>
+                                                </div>
+
+                                                <!-- Customer Support -->
+                                                <div class="footer-col">
+                                                    <h4>Customer support</h4>
+                                                    <ul>
+                                                        <li><a href="#">Help & contact us</a></li>
+                                                        <li><a href="#">Delivery information</a></li>
+                                                        <li><a href="#">Track your order</a></li>
+                                                        <li><a href="#">Returns & exchange</a></li>
+                                                        <li><a href="#">Promotion Terms & conditions</a></li>
+                                                        <li><a href="#">Terms & conditions</a></li>
+                                                    </ul>
+                                                </div>
+
+                                                <!-- Useful Links -->
+                                                <div class="footer-col">
+                                                    <h4>Useful Links</h4>
+                                                    <ul>
+                                                        <li><a href="#">Store finder</a></li>
+                                                        <li><a href="#">Sitemap</a></li>
+                                                        <li><a href="#">Fees and payments policy</a></li>
+                                                    </ul>
+                                                </div>
+
+                                                <!-- About -->
+                                                <div class="footer-col">
+                                                    <h4>About BabyZone</h4>
+                                                    <ul>
+                                                        <li><a href="#">Privacy Policy</a></li>
+                                                        <li><a href="#">Terms & conditions</a></li>
+                                                    </ul>
+                                                </div>
+
+                                                <!-- Social Media -->
+                                                <div class="footer-col">
+                                                    <h4>Social Media</h4>
+                                                    <div class="social-icons">
+                                                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                                        <a href="#"><i class="fab fa-instagram"></i></a>
+                                                        <a href="#"><i class="fab fa-twitter"></i></a>
+                                                        <a href="#"><i class="fab fa-youtube"></i></a>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </footer>
+                                    </section>
+
+                                </div>
+                            </div>
+                    <li class="nav-item dropdown-lg">
+                        <a class="nav-link dropdown-toggle text-white" href="#" id="megaMenu" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Rental Services
+                        </a>
+                        <div class="dropdown-menu mega-menu" aria-labelledby="megaMenu">
+                            <div class="row">
+
+
+                                <div class="container-fluid py-4">
+                                    <div class="row">
+
+                                        <!-- Sidebar Filters -->
+                                        <div class="col-md-3">
+                                            <div class="filter-box">
+                                                <h5>Filters</h5>
+
+                                                <p class="fw-bold">Gender</p>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="boy">
+                                                    <label class="form-check-label" for="boy">Boy</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="girl">
+                                                    <label class="form-check-label" for="girl">Girl</label>
+                                                </div>
+
+                                                <p class="fw-bold mt-3">Age group</p>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age1">
+                                                    <label class="form-check-label" for="age1">0-6 months</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age2">
+                                                    <label class="form-check-label" for="age2">7-12 months</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age3">
+                                                    <label class="form-check-label" for="age3">Kids</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="age4">
+                                                    <label class="form-check-label" for="age4">Adults</label>
+                                                </div>
+
+                                                <p class="fw-bold mt-3">Brands</p>
+                                                <div class="scroll-box">
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand1">
+                                                        <label class="form-check-label" for="brand1">Babyhug</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand2">
+                                                        <label class="form-check-label" for="brand2">Babyoye</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand3">
+                                                        <label class="form-check-label" for="brand3">Kookie Kids</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="brand4">
+                                                        <label class="form-check-label" for="brand4">Carter’s</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Product Grid -->
+                                        <div class="col-md-9">
+                                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                                <h4>Rental Services</h4>
+                                                <select class="form-select w-auto">
+                                                    <h4>Sort by</h4>
+                                                    <option>New arrivals</option>
+                                                    <option>Price: Low to High</option>
+                                                    <option>Price: High to Low</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="row g-4">
+
+                                                <!-- Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black">
+                                                        <img src="images/luvlap babysafety .jpg" alt="Product"
+                                                            height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>LuvLap Galaxy Baby Scroller for 3 years,5 point safety
+                                                                harness</h6>
+                                                            <p class="mb-1">Price: ₹199 for one day</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Another Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black ">
+                                                        <img src="images/light weight.webp" alt="Product"
+                                                            height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>Lightweight& compact tour infant Travel stroller with
+                                                                compact fold - blue </h6>
+                                                            <p class="mb-1">Price: ₹199 for one day</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Another Product Card -->
+                                                <div class="col-md-4">
+                                                    <div class="product-card p-2 border-rounded -black ">
+                                                        <img src="images/baby hug.webp" alt="Product" height="300vh">
+                                                        <div class="p-2">
+                                                            <h6>Babyhug Lil Giffee Baby stroller-yellow</h6>
+                                                            <p class="mb-1">Price: ₹200 for one day</p>
+                                                            <p class="mb-1">Age: 0-12m, 3-4y, 4-5</p>
+                                                            <p>
+                                                                Color:
+                                                                <span class="color-dot" style="background:red;"></span>
+                                                                <span class="color-dot" style="background:blue;"></span>
+                                                                <span class="color-dot"
+                                                                    style="background:black;"></span>
+                                                            </p>
+                                                            <button class="btn btn-warning btn-sm">Buy Now</button>
+                                                            <button class="btn btn-outline-dark btn-sm">Add to
+                                                                Cart</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                        <section class="footer">
+                                            <footer>
+                                                <div class="footer-container">
+
+                                                    <!-- Logo & Address -->
+                                                    <div class="footer-logo">
+                                                        <img src="images/baby zone.png" alt="BabyZone">
+                                                        <p>4th street, pallavaram,<br>
+                                                            Near bus stand<br>
+                                                            Madurai-234567</p>
+                                                    </div>
+
+                                                    <!-- Top Categories -->
+                                                    <div class="footer-col">
+                                                        <h4>Top categories</h4>
+                                                        <ul>
+                                                            <li><a href="#">Baby Fashion</a></li>
+                                                            <li><a href="#">Toys</a></li>
+                                                            <li><a href="#">Footwear & Accessories</a></li>
+                                                            <li><a href="#">Moms & Baby care</a></li>
+                                                            <li><a href="#">Furniture & Bedding</a></li>
+                                                            <li><a href="#">Rental services</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- Customer Support -->
+                                                    <div class="footer-col">
+                                                        <h4>Customer support</h4>
+                                                        <ul>
+                                                            <li><a href="#">Help & contact us</a></li>
+                                                            <li><a href="#">Delivery information</a></li>
+                                                            <li><a href="#">Track your order</a></li>
+                                                            <li><a href="#">Returns & exchange</a></li>
+                                                            <li><a href="#">Promotion Terms & conditions</a></li>
+                                                            <li><a href="#">Terms & conditions</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- Useful Links -->
+                                                    <div class="footer-col">
+                                                        <h4>Useful Links</h4>
+                                                        <ul>
+                                                            <li><a href="#">Store finder</a></li>
+                                                            <li><a href="#">Sitemap</a></li>
+                                                            <li><a href="#">Fees and payments policy</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- About -->
+                                                    <div class="footer-col">
+                                                        <h4>About BabyZone</h4>
+                                                        <ul>
+                                                            <li><a href="#">Privacy Policy</a></li>
+                                                            <li><a href="#">Terms & conditions</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <!-- Social Media -->
+                                                    <div class="footer-col">
+                                                        <h4>Social Media</h4>
+                                                        <div class="social-icons">
+                                                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                                            <a href="#"><i class="fab fa-instagram"></i></a>
+                                                            <a href="#"><i class="fab fa-twitter"></i></a>
+                                                            <a href="#"><i class="fab fa-youtube"></i></a>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+                                            </footer>
+                                        </section>
+
+                                    </div>
+                                </div>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Offers</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav> 
+    
+    <div class="checkout-container py-4">
+    <div class="checkout-left">
+      <h2>Contact</h2>
+      <input type="email" placeholder="Email (for order updates)">
+      <label class="checkbox">
+        <input type="checkbox"> Send me order updates, news and offers on Email and WhatsApp
+      </label>
+
+      <h3>Delivery address</h3>
+      <select>
+        <option>Country/Region</option>
+      </select>
+
+      <div class="row">
+        <input type="text" placeholder="First name">
+        <input type="text" placeholder="Last name">
+      </div>
+
+      <input type="text" placeholder="Address">
+
+      <div class="row">
+        <input type="text" placeholder="City">
+        <input type="text" placeholder="State">
+        <input type="text" placeholder="Pincode">
+      </div>
+
+      <input type="text" placeholder="Phone Number">
+      
+    </div>
+
+    <div class="checkout-right">
+      <h2>Order Summary</h2>
+      <div class="order-item">
+        <img src="images/Rectangle 102.png" alt="Product">
+        <div class="order-details">
+          <p><strong>Mothercare Junior Boys Game Day Everley Striped Polo Shirt - Blue</strong></p>
+          <p>Qty: 1</p>
+          <p>Age: 0-12m</p>
+          <p>Price: ₹1,699</p>
+        </div>
+      </div>
+
+      <input type="text" class="discount" placeholder="Discount code or gift card">
+
+      <div class="price-summary">
+        <p>Sub total <span>₹1,699</span></p>
+        <p>Flat rate : ₹99.00</p>
+        <p>Shipping to Madhya Pradesh</p>
+        <hr>
+        <p class="total">Total <span>₹1,798</span></p>
+        <small>(includes ₹251.62 CGST, ₹251.62 SGST)</small>
+      </div>
+    </div>
+  </div>
+
+     
+   
+        <section class="footer">
+            <footer>
+                <div class="footer-container">
+
+                    <!-- Logo & Address -->
+                    <div class="footer-logo">
+                        <img src="images/baby zone.png" alt="BabyZone">
+                        <p>4th street, pallavaram,<br>
+                            Near bus stand<br>
+                            Madurai-234567</p>
+                    </div>
+
+                    <!-- Top Categories -->
+                    <div class="footer-col">
+                        <h4>Top categories</h4>
+                        <ul>
+                            <li><a href="#">Baby Fashion</a></li>
+                            <li><a href="#">Toys</a></li>
+                            <li><a href="#">Footwear & Accessories</a></li>
+                            <li><a href="#">Moms & Baby care</a></li>
+                            <li><a href="#">Furniture & Bedding</a></li>
+                            <li><a href="#">Rental services</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Customer Support -->
+                    <div class="footer-col">
+                        <h4>Customer support</h4>
+                        <ul>
+                            <li><a href="#">Help & contact us</a></li>
+                            <li><a href="#">Delivery information</a></li>
+                            <li><a href="#">Track your order</a></li>
+                            <li><a href="#">Returns & exchange</a></li>
+                            <li><a href="#">Promotion Terms & conditions</a></li>
+                            <li><a href="#">Terms & conditions</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Useful Links -->
+                    <div class="footer-col">
+                        <h4>Useful Links</h4>
+                        <ul>
+                            <li><a href="#">Store finder</a></li>
+                            <li><a href="#">Sitemap</a></li>
+                            <li><a href="#">Fees and payments policy</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- About -->
+                    <div class="footer-col">
+                        <h4>About BabyZone</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & conditions</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="footer-col">
+                        <h4>Social Media</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+            </footer>
+        </section>
